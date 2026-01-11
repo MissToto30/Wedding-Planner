@@ -1,0 +1,1259 @@
+/*======================= 
+ Navbar Styling start 
+ ========================*/
+body {
+  padding-top: 66px; /* Adjust to your navbar height */
+}
+
+.navbar-custom {
+  background-color: #ff69b4; /* Keep Hot Pink */
+  position: fixed;          /* Fix navbar to top */
+  top: 0;                   /* Stick to top */
+  left: 0;
+  width: 100%;              /* Full width */
+  z-index: 1050;            /* Keep above other content */
+}
+.navbar-custom .nav-link {
+  color: white !important;
+  font-weight: 600;
+}
+
+.navbar-custom .company-name {
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+    /* Navbar brand and links */
+    .navbar-custom .navbar-brand,
+    .navbar-custom .nav-link {
+      color: #fff !important; /* White text */
+    }
+
+    .navbar-custom .nav-link:hover {
+      color: #ffe4f0 !important; /* Light pink hover */
+    }
+
+    /* Dropdown menu */
+    .navbar-custom .dropdown-menu {
+      background-color: #fff; /* White dropdown */
+    }
+
+    .navbar-custom .dropdown-item {
+      color: #ff69b4; /* Pink text */
+    }
+
+    .navbar-custom .dropdown-item:hover {
+      background-color: #ff69b4;
+      color: #fff;
+    }
+
+    /* Buttons */
+    .btn-logn {
+      border: 2px solid #fff;
+      color: #fff;
+    }
+    .btn-logn:hover {
+      background-color: #fff;
+      color: #ff69b4;
+    }
+
+    .btn-register {
+           border: 2px solid #fff;
+      color: #fff;
+    }
+    .btn-register:hover {
+    background-color: #fff;
+      color: #ff69b4;
+      
+    }
+    .navbar-custom .navbar-toggler {
+  border-color: #fff;
+}
+.navbar-custom .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+
+/* ===== Buttons Css ===== */
+.header-one .header-content-area .primary-btn-outline {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.header-one .header-content-area .active.primary-btn-outline, .header-one .header-content-area .primary-btn-outline:hover, .header-one .header-content-area .primary-btn-outline:focus {
+  background: var(--primary-dark);
+  color: var(--white);
+}
+.header-one .header-content-area .deactive.primary-btn-outline {
+  color: var(--dark-3);
+  border-color: var(--gray-4);
+  pointer-events: none;
+}
+/* Make sure nav links stack vertically on mobile */
+@media (max-width: 991px) {
+  .navbar-custom .navbar-collapse {
+    background-color: #ff69b4; /* Same pink when expanded */
+    padding: 10px 0;
+  }
+
+  .navbar-custom .nav-link {
+    display: block;
+    text-align: center; /* Center text for mobile */
+    padding: 10px;
+  }
+
+  .navbar-custom .btn-logn,
+  .navbar-custom .btn-register {
+    display: block;
+    width: 80%;         /* Make buttons full-width-ish */
+    margin: 8px auto;   /* Center them */
+    text-align: center;
+  }
+
+  .navbar-custom .company-name {
+    font-size: 20px; /* Slightly smaller on small screens */
+  }
+}
+.navbar-custom .navbar-toggler {
+  border-color: #fff;
+}
+
+.navbar-custom .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+
+/*===================== 
+ Navbar Styling end
+ ======================*/
+
+/*==================== 
+ Register Page 
+ ======================*/
+.register-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ff69b4, #ffb6c1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  font-size: x-small;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;   /* smaller card to fit laptop screens */
+  background: #fff;
+  border-radius: 18px;        /* balanced inside padding */
+  box-shadow: 0 7px 20px rgba(0,0,0,0.1);
+  margin: 0 auto;        /* center align */
+}
+
+.register-card h2 {
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 16px;
+  color: #c71c6c;
+  font-size: 34px;       /* slightly smaller heading */
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.btn-primary {
+  background-color: #c71c6c;
+  border: none;
+  font-weight: 500;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+  width: 100%;
+  font-size: 15px;
+}
+
+.btn-primary:hover {
+  background-color: #a51857;
+}
+
+/* 📱 Mobile tweaks */
+@media (max-width: 576px) {
+  .register-card {
+    padding: 16px 14px;
+    border-radius: 14px;
+    max-width: 100%;   /* full width on small screens */
+  }
+
+  .register-card h2 {
+    font-size: 20px;
+  }
+
+  .btn-primary {
+    padding: 9px;
+    font-size: 14px;
+  }
+}
+
+/*=================
+ Register Page End
+ ===================*/
+
+ /* =================
+ Login Page Styling 
+ ==================== */
+
+.bold {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ff69b4, #ffb6c1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.login-wrapper {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+.login-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.login-title {
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #ff1493;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: #333;
+}
+
+.form-control {
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.btn-login {
+  width: 100%;
+  background: #ff1493;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  background: #e01383;
+}
+
+.signup-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.signup-text a {
+  color: #ff1493;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
+.forgot-password-link {
+  color: #c71c6c;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.forgot-password-link:hover {
+  text-decoration: underline;
+  color: #a01557;
+}
+
+ /* ===================
+ Login Page Styling end
+  ====================== */
+   /* ===================
+    Background fix start
+  ====================== */
+.final {
+  background-image: url("Images/backgroung-1.jpg") !important;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  width: 100%;
+  margin: 0;        /* remove unwanted gaps */
+  padding: 0;       /* no padding pushing content */
+}
+
+
+/* 📱 Mobile Optimization */
+@media (max-width: 768px) {
+  .final {
+    background-size: cover;      /* ensures it fits */
+    background-attachment: scroll; /* prevent laggy fixed bg on mobile */
+  }
+}
+
+ /* ===================
+ Background fix end
+  ====================== */
+
+   /* ===================
+    header start
+  ====================== */
+  /* Custom Carousel Styling */
+
+.cuutom-carousel {
+  width: 100%;              /* full width */
+  max-width: 100%;          /* remove restriction */
+  margin: 0;                /* no margin */
+  padding: 0;               /* no padding */
+  border-radius: 0;         /* optional – removes curve for true full width */
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  margin-bottom: 50px;
+}
+
+.cuutom-carousel img {
+  width: 100%;              /* stretch to container */
+  height: 450px;
+  object-fit: cover;        /* keep image ratio */
+  display: block;           /* removes inline gap */
+}
+
+
+/* Caption Styling */
+.cuutom-carousel .carousel-caption {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 15px 20px;
+  border-radius: 12px;
+}
+
+.cuutom-carousel .carousel-caption h5 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.cuutom-carousel .carousel-caption p {
+  font-size: 15px;
+  color: #f1f1f1;
+  margin: 5px 0 0;
+}
+
+/* Carousel arrows styling */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-size: 40px 40px;   /* make bigger */
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(235, 12, 116, 0.863); /* pink background */
+ color: black;
+}
+
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+  background-color: rgba(199, 28, 108, 1); /* darker on hover */
+  color: black;
+}
+
+
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .cuutom-carousel img {
+    height: 280px;
+  }
+  .cuutom-carousel .carousel-caption h5 {
+    font-size: 18px;
+  }
+  .cuutom-carousel .carousel-caption p {
+    font-size: 13px;
+  }
+}
+ /* ===================
+     header end
+   ====================== */
+ /* ===================
+     menu start
+   ====================== */
+
+   .scroll-cards-container {
+  overflow-x: auto;
+  padding: 20px;
+  white-space: nowrap;
+}
+
+.scroll-cards {
+  display: flex;
+  gap: 15px;
+}
+
+.scroll-cards .card {
+  min-width: 300px;
+  border-radius: 20px;
+  flex: 0 0 auto;
+  overflow: hidden;
+}
+
+.scroll-cards img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+.menu-heading {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #c71c6c;
+}
+
+/* Horizontal scroll container */
+.menu-scroll {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding: 10px 0;
+  scroll-behavior: smooth;
+  border-bottom: 3px solid #c71c6c; /* scrolling line effect */
+}
+
+/* Hide scrollbar (optional) */
+.menu-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.menu-scroll::-webkit-scrollbar-thumb {
+  background: #c71c6c;
+  border-radius: 10px;
+}
+.menu-scroll::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.menu-scroll img:hover {
+  transform: scale(1.05);
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+
+}
+ /* ===================
+     menu end
+   ====================== */
+ /* ===================
+     Gallery start
+   ====================== */
+.gallery-section .card {
+  margin-bottom: 15px; /* spacing between rows */
+  border: none; 
+  overflow: hidden; 
+  border-radius: 12px;
+}
+
+.gallery-section img {
+  width: 100%;
+  height: 350px;         /* 🔹 fixed height for all images */
+  object-fit: cover;     /* keeps aspect ratio, crops nicely */
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-section img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+ /* ===================
+     Gallery end
+   ====================== */
+
+    /* ===================
+     ABOUT START
+   ====================== */
+  .about-card {
+  max-width: 100%;
+  width: 100%;
+  margin-bottom: 10px;
+  background: transparent !important;
+}
+
+.about-card img {
+  object-fit: cover;
+  width: 100%;
+  max-height: 250px;     /* 🔹 prevents image from being too long */
+  border-radius: 12px 0 0 12px;
+  display: block;
+}
+
+.about-card .card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30px;
+}
+
+/* 📱 Mobile adjustments */
+@media (max-width: 768px) {
+  .about-card img {
+    border-radius: 12px 12px 0 0;
+    height: 250px;       /* 🔹 fixed clean height for mobile */
+    max-height: none;    /* allow normal scaling on small screens */
+  }
+
+  .about-card .card-body {
+    text-align: center;
+    align-items: center;
+  }
+}
+   /* ===================
+     ABOUT END
+   ====================== */
+   /* ===================
+     CATERING START
+   ====================== */
+/* Section spacing */
+.packages-section {
+  padding: 60px 20px;
+}
+
+/* Wrapper for responsive layout */
+.packages-wrapper {
+  gap: 2rem; /* spacing between cards */
+}
+
+/* Card styling */
+.package-card {
+  width: 20rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.package-card img {
+  object-fit: cover;
+  height: 200px;
+}
+
+/* Hover effect */
+.package-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive cards for mobile */
+@media (max-width: 768px) {
+  .package-card {
+    width: 100%; /* full width on small screens */
+  }
+}
+
+.rounded-peell {
+  background-color: #a21455;
+  width: 100%;        /* Full width */
+  display: block;     /* Ensure it behaves like a block element */
+  text-align: center; /* Center text inside */
+  padding: 10px 20px; /* Adjust padding for better size */
+  color: #fff;        /* White text for contrast */
+  border: none;       /* Remove default borders*/
+}
+   /* ===================
+     CATERING END 
+   ====================== */
+
+/* ===================
+    FOOTER  START
+====================== */
+
+.custom-footer {
+  background: #ff69b4; /* slightly richer shade for elegance */
+  color: #fff;
+  padding: 50px 20px;
+  font-size: 20px;
+    max-height: 30% !important; 
+}
+
+/* Headings */
+.custom-footer h5 {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* About text */
+.custom-footer p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #f1f1f1;
+}
+
+/* Footer links */
+.footer-link {
+  color: #e8e8e8;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+  margin-bottom: 4px;
+}
+.footer-link:hover {
+  color: #ff80ab; /* soft pink highlight */
+  transform: translateX(3px);
+}
+
+/* Social icons */
+.custom-footer .btn-outline {
+  border-color: #fff;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+.custom-footer .btn-outline:hover {
+  background: #ff4081;
+  border-color: #ff4081;
+  color: #fff;
+  transform: translateY(-2px);
+}
+/* Footer image fix */
+.footer-img {
+  width: 100%;          /* always fits column width */
+  max-width: 150px;     /* optional: limits large images */
+  height: auto;         /* keeps aspect ratio */
+  display: block;
+  margin: 10px auto 0;  /* centers with spacing */
+  border-radius: 10px;  /* keeps your style */
+  object-fit: cover;    /* fills area without stretching */
+}
+
+/* Extra: prevent footer horizontal scroll */
+.custom-footer {
+  overflow-x: hidden;
+}
+
+/* Mobile tweaks */
+@media (max-width: 576px) {
+  .footer-img {
+    max-width: 150px;   /* smaller on small screens */
+  }
+}
+/* Subscribe input + button */
+.btn-subscribe {
+  background: #2b0617;
+  color: #fff;
+  border: none;
+  transition: all 0.3s ease;
+}
+.btn-subscribe:hover {
+  background: #ff4081; /* bright pink */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.custom-footer input[type="email"] {
+  max-width: 65%;
+  border: none;
+  padding: 10px 15px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 992px) {
+  .custom-footer .row > div {
+    text-align: center;
+  }
+  .custom-footer form {
+    flex-direction: column;
+  }
+  .custom-footer input[type="email"] {
+    max-width: 100%;
+    margin-bottom: 10px;
+  }
+  .btn-subscribe {
+    width: 100%;
+  }
+}
+/* ===================
+    FOOTER  END 
+====================== */
+
+
+/*======================
+Menu page menu 2 start
+======================*/
+
+/* Card Styling */
+.menu-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Image Styling */
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+/* Button Styling */
+.btn-pink {
+  background-color: #a21455;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 25px;
+  padding: 10px 20px;
+  transition: 0.3s ease;
+  display: inline-block;
+  text-decoration: none;
+}
+.btn-pink:hover {
+  background-color: #a21455;
+  color: #fff;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 992px) { /* Tablet */
+  .card-img-top {
+    height: 200px;
+  }
+}
+@media (max-width: 768px) { /* Mobile */
+  .card-img-top {
+    height: 180px;
+  }
+  .btn-pink {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 576px) { /* Small Mobile */
+  .card-img-top {
+    height: 160px;
+  }
+  .card-title {
+    font-size: 16px;
+  }
+  .card-text {
+    font-size: 14px;
+  }
+}
+/*======================
+Menu page menu 2 end
+======================*/
+
+/*============================
+Gallery page gallery 2 start
+============================*/
+/* Section Title */
+.pro-gallery-title {
+  font-size: 2rem;
+  color: #222;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  text-align: center;
+}
+.pro-gallery-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #ff4da6;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Grid Layout */
+.pro-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Gallery Items */
+.pro-gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.pro-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+  display: block;
+  border-radius: 15px;
+}
+
+/* Hover Effects */
+.pro-gallery-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+.pro-gallery-item:hover img {
+  transform: scale(1.1);
+}
+
+/* 📱 Responsive Tweaks */
+@media (max-width: 576px) { /* Small mobile */
+  .pro-gallery-grid {
+    grid-template-columns: 1fr; /* Single column */
+    gap: 15px;
+  }
+  .pro-gallery-title {
+    font-size: 1.2rem;
+  }
+}
+
+@media (min-width: 577px) and (max-width: 768px) { /* Tablet */
+  .pro-gallery-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 per row */
+  }
+  .pro-gallery-title {
+    font-size: 1.5rem;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) { /* Laptop */
+  .pro-gallery-grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 per row */
+  }
+}
+
+@media (min-width: 1201px) { /* Large PC screens */
+  .pro-gallery-grid {
+    grid-template-columns: repeat(4, 1fr); /* 4 per row */
+  }
+}
+/* Book Now Button */
+/* Book Now Button - Always Visible */
+.pro-gallery-btn {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%; /* button width inside card */
+  text-align: center;
+  background: #a21455;
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 0;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  z-index: 2;
+  transition: background 0.3s ease;
+}
+
+/* Hover effect only changes color */
+.pro-gallery-btn:hover {
+  background: #e60073;
+}
+
+/*============================
+Gallery page gallery 2 end
+============================*/
+
+/*==============================================
+contact page contact 2 start and index contact
+===============================================*/
+
+/* Section Title */
+.nexa-contact-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #c71c6c;
+  position: relative;
+
+  text-align: center;
+}
+.nexa-contact-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #ff4da6;
+  margin: 12px auto 0;
+  border-radius: 2px;
+    text-align: center;
+}
+
+/* Form */
+.nexa-contact-form {
+  max-width: 650px;
+ background-color:#c71c6c;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+  
+}
+
+/* Inputs */
+.nexa-input, 
+.nexa-textarea {
+  border-radius: 12px;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+.nexa-input:focus, 
+.nexa-textarea:focus {
+  border-color: #c71c6c;
+  box-shadow: 0 0 6px rgba(199,28,108,0.3);
+}
+
+/* Labels */
+.nexa-contact-form label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+/* Button */
+.nexa-btn {
+  background: #5e1637;
+  color: #fff;
+  font-weight: 600;
+  padding: 12px 35px;
+  border-radius: 30px;
+  border: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+.nexa-btn:hover {
+  background: #a21455;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nexa-contact-form {
+    padding: 25px 20px;
+  }
+  .nexa-contact-title {
+    font-size: 1.8rem;
+  }
+}
+/*==============================================
+contact page contact 2 end and index contact
+=================================================*/
+
+/*===========================
+about page about 2 start
+=============================*/
+/* Compact Company About Section Styles - Optimized for Shorter Height */
+.company-about-section {
+  padding: 40px 0; /* Reduced padding for shorter overall height */
+
+}
+
+.company-about-section h2 {
+  font-size: 2.2rem; /* Slightly smaller for compactness */
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  margin-bottom: 1.5rem; /* Reduced margin */
+  color: #c71c6c;
+}
+
+.company-about-section h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #c71c6c;
+  margin: 10px auto;
+  border-radius: 2px;
+}
+
+.company-about-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(199, 28, 108, 0.1) !important;
+  max-width: 900px;
+  margin: 0 auto 2rem auto; /* Reduced bottom margin */
+  border-radius: 15px !important; /* Simpler rounded corners */
+}
+
+.company-about-card:hover {
+  transform: translateY(-5px); /* Subtler lift */
+  box-shadow: 0 15px 30px rgba(199, 28, 108, 0.1) !important;
+}
+
+.company-about-card .row {
+  min-height: 350px; /* Fixed compact height for the entire card */
+}
+
+.company-about-card .col-md-5 img {
+  height: 100%;
+  min-height: 350px; /* Compact image height */
+  object-fit: cover;
+  border-radius: 15px 0 0 15px;
+  transition: transform 0.3s ease;
+}
+
+.company-about-card:hover .col-md-5 img {
+  transform: scale(1.02); /* Mild zoom */
+}
+
+.company-about-card .card-body {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 25px; /* Reduced padding for compactness */
+  border-radius: 0 15px 15px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.company-about-card .card-body h3 {
+  font-size: 1.5rem; /* Smaller heading */
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 1rem;
+  color: #c71c6c;
+}
+
+.company-about-card .card-text {
+  font-size: 1rem; /* Standard size, no clamp for simplicity */
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+  flex-grow: 1; /* Allows text to fill space without extra height */
+}
+
+.company-about-card .card-text.text-muted {
+  color: #6c757d !important;
+}
+
+.company-about-card small {
+  font-style: italic;
+  opacity: 0.8;
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+/* Social Media and Contact - Integrated Higher Up */
+.company-social-contact {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto; /* Pushes to bottom of card-body without adding height */
+  padding-top: 15px;
+  border-top: 1px solid rgba(199, 28, 108, 0.1);
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.company-social-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.company-social-icons h5 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+  color: #c71c6c;
+  white-space: nowrap;
+}
+
+.company-social-icons .social-links {
+  display: flex;
+  gap: 8px;
+}
+
+.company-social-icons .social-links a {
+  transition: all 0.3s ease;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.company-social-icons .social-links a:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 4px 12px rgba(199, 28, 108, 0.3);
+}
+
+.company-social-icons .social-links a[href*="facebook"] {
+  background-color: #1877f2;
+}
+
+.company-social-icons .social-links a[href*="instagram"] {
+  background: linear-gradient(45deg, #e4405f, #f77737);
+}
+
+.company-social-icons .social-links a[href*="twitter"] {
+  background-color: #1da1f2;
+}
+
+.company-social-icons .social-links a[href*="mailto"] {
+  background-color: #ea4335;
+}
+
+/* Contact Button - Compact */
+.company-social-contact .btn {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  border-radius: 25px !important;
+  padding: 8px 20px !important;
+  font-size: 0.95rem;
+  background-color: #c71c6c !important;
+  border-color: #c71c6c !important;
+  color: #fff !important;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.company-social-contact .btn:hover {
+  transform: translateY(-2px);
+  background-color: #a81459 !important;
+  border-color: #a81459 !important;
+  box-shadow: 0 4px 15px rgba(199, 28, 108, 0.3) !important;
+}
+
+/* Responsive Adjustments - Focus on Compactness */
+@media (max-width: 767.98px) {
+  .company-about-section {
+    padding: 30px 0;
+  }
+  
+  .company-about-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .company-about-card {
+    margin-bottom: 1rem;
+    border-radius: 10px !important;
+  }
+  
+  .company-about-card .row {
+    min-height: 300px; /* Even shorter on mobile */
+  }
+  
+  .company-about-card .col-md-5 img {
+    border-radius: 10px 10px 0 0;
+    min-height: 200px; /* Compact image on mobile */
+  }
+  
+  .company-about-card .card-body {
+    border-radius: 0 0 10px 10px;
+    padding: 20px;
+  }
+  
+  .company-about-card h3 {
+    font-size: 1.3rem;
+    text-align: center;
+  }
+  
+  .company-about-card .card-text {
+    font-size: 0.95rem;
+    text-align: justify;
+  }
+  
+  .company-social-contact {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding-top: 10px;
+  }
+  
+  .company-social-icons {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  .company-social-icons h5 {
+    order: 1;
+  }
+  
+  .company-social-icons .social-links {
+    order: 2;
+  }
+  
+  .company-social-contact .btn {
+    order: 3;
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .company-about-card .row {
+    min-height: 320px;
+  }
+  
+  .company-about-card .col-md-5 img {
+    min-height: 320px;
+  }
+  
+  .company-social-contact {
+    flex-wrap: nowrap;
+  }
+}
+
+@media (min-width: 992px) {
+  .company-about-section {
+    padding: 50px 0;
+  }
+  
+  .company-about-card .card-body {
+    padding: 30px;
+  }
+}
+
+/* Prevent overflow and ensure compactness */
+.company-about-section,
+.company-about-card {
+  overflow: hidden;
+}
+
+.company-about-card .card-text p:last-child {
+  margin-bottom: 0; /* Remove extra space after last paragraph */
+}
+
+/*===========================
+about page about 2 end
+=============================*/

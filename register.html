@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Setup</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!---header start-->
+   <link href="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+  <script src="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+ <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+      <!--------------
+    navbar start
+    ---------------->
+   <nav class="navbar navbar-expand-lg navbar-custom">
+  <!-- Left Side: Company Logo + Name -->
+  <a class="navbar-brand d-flex align-items-center" href="index.html">
+    <img src="Images/logo.png" alt="Logo" height="40" width="50px" class="mr-2">
+    <span class="company-name">Royal Occasions</span>
+  </a>
+
+  <!-- Toggler for mobile -->
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <!-- Right Side: Nav Links + Buttons -->
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item active">
+        <a class="nav-link" href="index.html">Home <span class="sr-only">(current)</span></a>
+      </li>
+      <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+      <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+      <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+    </ul>
+    <div class="ml-lg-3">
+      <a href="login.html" class="btn btn-logn my-2 my-sm-0 mr-2">Login</a>
+      <a href="register.html" class="btn btn-register my-2 my-sm-0">Register</a>
+    </div>
+  </div>
+</nav>
+   <!--------------
+    navbar end
+    ---------------->
+
+    <!-----------------------
+     rigister page start
+     --------------------------> 
+  <div class="register-container">
+  <div class="register-card">
+    <h2>Register</h2>
+    <form>
+      <!-- First & Last Name -->
+      <div class="form-row">
+        <div class="form-group col-md-6">
+          <label class="form-label" for="firstName">First Name</label>
+          <input 
+            type="text" 
+            class="form-control" 
+            id="firstName" 
+            placeholder="Enter first name" 
+            required
+            pattern="[A-Za-z]{2,}" 
+            title="First name must contain at least 2 letters (A–Z only)">
+        </div>
+        <div class="form-group col-md-6">
+          <label class="form-label" for="lastName">Last Name</label>
+          <input 
+            type="text" 
+            class="form-control" 
+            id="lastName" 
+            placeholder="Enter last name" 
+            required
+            pattern="[A-Za-z]{2,}" 
+            title="Last name must contain at least 2 letters (A–Z only)">
+        </div>
+      </div>
+
+      <!-- Date of Birth -->
+      <div class="form-group">
+        <label class="form-label" for="dob">Date of Birth</label>
+        <input 
+          type="date" 
+          class="form-control" 
+          id="dob" 
+          required>
+      </div>
+
+      <!-- Gender -->
+      <div class="form-group">
+        <label class="form-label">Gender</label>
+        <div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" id="male" value="male" required>
+            <label class="form-check-label" for="male">Male</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" id="female" value="female" required>
+            <label class="form-check-label" for="female">Female</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" id="other" value="other" required>
+            <label class="form-check-label" for="other">Other</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label class="form-label" for="email">Email address</label>
+        <input 
+          type="email" 
+          class="form-control" 
+          id="email" 
+          placeholder="Enter email" 
+          required
+          pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" 
+          title="Please enter a valid email (e.g., name@example.com)">
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label class="form-label" for="password">Password</label>
+        <input 
+          type="password" 
+          class="form-control" 
+          id="password" 
+          placeholder="Password" 
+          required
+          pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}" 
+          title="Password must be at least 8 characters, include one uppercase, one lowercase, one number, and one special character">
+      </div>
+
+      <!-- Remember Me -->
+      <div class="form-group form-check">
+        <input 
+          type="checkbox" 
+          class="form-check-input" 
+          id="check" 
+          required>
+        <label class="form-check-label" for="check">Remember me</label>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="btn btn-primary">Register</button>
+    </form>
+  </div>
+</div>
+
+     <!-----------------------
+     rigister page end
+     -------------------------->
+
+     
+     <!-- jQuery, Popper, and Bootstrap JS -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>
